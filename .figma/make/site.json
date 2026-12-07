@@ -1,0 +1,10 @@
+{
+  "description": "Generate and preview custom GitHub profile graphics with dark futuristic hyperspace aesthetics, then export them as SVG and PNG assets for your README and profile picture.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
